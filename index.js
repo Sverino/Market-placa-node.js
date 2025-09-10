@@ -1,10 +1,13 @@
-const express = require("express")
+const express = require("express");
+const connectDataBase = require("./src/database/database");
 
 const app = express();
 
-const post = 3000;
+const port = 3000;
 
 app. use(express.json());
+
+connectDataBase();
 
 app.get("/", (req,res) => {
     res.send({
@@ -13,6 +16,7 @@ app.get("/", (req,res) => {
 });
 
 app.listen(port, () => {
-    console.log('Servidor rodando em: htt://localhost:${3000}');
+    console.log('Servidor rodando em: htt://localhost:${port}');
 
 });
+
