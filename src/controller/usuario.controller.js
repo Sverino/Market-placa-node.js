@@ -76,7 +76,7 @@ const removeUserAddressController = async (req, res) => {
     }
 };
 
-const addUserFavProduct = async (req, res) => {
+const addUserFavProductcontroller = async (req, res) => {
     try{
 
 
@@ -87,7 +87,7 @@ const addUserFavProduct = async (req, res) => {
     }
 };
 
-const removeUserFavProduct = async (req, res) => {
+const removeUserFavProductcontroller = async (req, res) => {
     try{
 
 
@@ -106,8 +106,8 @@ module.exports = {
     removeUserController,
     addUserAddressController,
     removeUserAddressController,
-    addUserFavProduct,
-    removeUserFavProduct,
-    addUserFavProduct,
-    removeUserFavProduct
+    addUserFavProductcontroller,
+    removeUserFavProductcontroller,
+    addUserFavProductcontroller,
+    removeUserFavProductcontroller,
 }
