@@ -10,7 +10,7 @@ router.get('findAll' findAllUsersController.findAllUsersController);
 //rotas post
 router.post('/create'  createUserController.createUserController);
 router.post('/addAddress/:id' updateUserControll.updateUserController);
-router.post('/addfavProduct:id'  addUserFavProduct.addUserFavProduct);
+router.post('/addfavProduct:id'  addUserFavProduct.addUserFavProductcontroller);
 
 //rotas put
 router.put('/update/:id' updateUserController.updateUserController);
