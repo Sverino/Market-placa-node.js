@@ -18,12 +18,12 @@ const UsuarioSchema = new mongoose.Schema({
     createdAt: {type: Data, required: true},
     prudutos_fav:[
         {
-            _id: {type: mongoose.Schema.Types.ObjectId, required: true, unique: true, ref "produto"},
+            _id: {type: mongoose.Schema.Types.ObjectId, required: true, unique: true, ref: "produto"},
             createdAt: { type: string, required: true },
 
         }
     ],
-    admin: {type: Boolean, required: default: false},
+    admin: {type: Boolean, required, default: false},
     
 
 });
