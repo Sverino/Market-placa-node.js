@@ -12,14 +12,16 @@ const UsuarioSchema = new mongoose.Schema({
             numero: { type: Number, required: true },
             complemento: { type: string, required: false},
             cep: { type: string, required: true },
-            createdAt: { type: string, required: true },
+            createdAt: { type: string, required: true default: Data.now()},
         }
     ],
-    createdAt: {type: Data, required: true},
+    createdAt: {type: Data, required: true default: Data.now()},
     prudutos_fav:[
         {
             _id: {type: mongoose.Schema.Types.ObjectId, required: true, unique: true, ref: "produto"},
-            createdAt: { type: string, required: true },
+            createdAt: { type: string, required: true default: Data.now()
+                
+             },
 
         }
     ],
