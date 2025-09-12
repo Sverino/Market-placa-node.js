@@ -4,6 +4,7 @@ const connectDataBase = require("./src/database/database"); //arquivo de conexap
 const usuario = require("/src/reouter/usuario.router"); //arquivo de rotas do usuario
 
 
+
 const app = express();
 
 const port = 3000;

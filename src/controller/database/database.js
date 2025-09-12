@@ -1,13 +1,15 @@
 const mongoose = require("mongoose");
 
 function connectDataBase() {
-    mongoose.connect("mongoose://localhost:27017",{
+    mongoose.connect("mongodb://localhost:27017",{
         userNewUrlParser: true,
         useUnifiedTopology: true,
 
-    }).then(() => {
+    })
+    .then(() => {
         console.log("MONGO DB CONECTADO");
-    }).catch(() => {
+    })
+    .catch(() => {
         return console.log("Erro na conexao com o banco: ${err}");
 
     })

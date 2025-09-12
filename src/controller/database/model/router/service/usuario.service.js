@@ -1,11 +1,11 @@
 const Usuatio = require("../model.Usuario");
 
 const findUserByIdController = (id) => {
-    retorn Usuario.findUserById(id);
+    return Usuario.findUserById(id);
 }
 
 const findAllUserService = () => {
-    retorn Usuario.find();
+    return Usuario.find();
 }
 
 const createUserService = (body) => {
